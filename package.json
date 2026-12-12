@@ -1,0 +1,53 @@
+{
+  "name": "local-llm-chat",
+  "version": "2.0.0",
+  "private": true,
+  "description": "A private chat app for local LLMs running in Ollama, with web search, tools and chat-with-your-documents. React + Vite front end, small Node.js server.",
+  "type": "module",
+  "main": "server/index.js",
+  "scripts": {
+    "dev": "node server/index.js --dev",
+    "build": "vite build",
+    "prestart": "npm run build",
+    "start": "node server/index.js",
+    "serve": "node server/index.js",
+    "typecheck": "tsc --noEmit"
+  },
+  "keywords": [
+    "ollama",
+    "qwen",
+    "llama",
+    "llm",
+    "chat",
+    "local-llm",
+    "rag",
+    "react"
+  ],
+  "license": "MIT",
+  "engines": {
+    "node": "^20.19.0 || >=22.12.0"
+  },
+  "dependencies": {
+    "katex": "^0.19.1",
+    "lucide-react": "^1.90.0",
+    "pdfjs-dist": "^6.5.438",
+    "react": "^19.3.1",
+    "react-dom": "^19.3.1",
+    "react-markdown": "^10.1.0",
+    "rehype-highlight": "^7.0.2",
+    "rehype-katex": "^7.0.1",
+    "remark-gfm": "^4.0.1",
+    "remark-math": "^6.0.0",
+    "search100x": "^4.0.0"
+  },
+  "devDependencies": {
+    "@types/react": "^19.3.3",
+    "@types/react-dom": "^19.3.0",
+    "@vitejs/plugin-react": "^6.3.1",
+    "typescript": "^7.0.2",
+    "vite": "^8.4.2"
+  },
+  "overrides": {
+    "katex": "$katex"
+  }
+}
