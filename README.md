@@ -54,7 +54,7 @@ A model without tool calling still chats normally, but it can't search the web o
 ## Quick start
 
 ```bash
-git clone https://github.com/<your-username>/local-llm-chat.git
+git clone https://github.com/andreimpana/local-llm-chat.git
 cd local-llm-chat
 npm install
 npm start
